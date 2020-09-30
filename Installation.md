@@ -1,5 +1,3 @@
-# Installation
-
 ## Prerequisites
 
 **NOTES: Only python2 is supported**
