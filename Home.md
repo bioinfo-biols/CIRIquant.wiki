@@ -1,5 +1,3 @@
-# Home
-
 ## Abount CIRIquant
 
 [![Build Status](https://travis-ci.com/Kevinzjy/CIRIquant.svg?branch=master)](https://travis-ci.com/Kevinzjy/CIRIquant)
